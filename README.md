@@ -2,8 +2,6 @@
 
 A **MATLAB/Simulink & Simscape R2025a** simulation project for detecting **rotor imbalance** and **bearing wear** in a brushed DC motor driven by a **4 kHz PWM H-bridge**.
 
-Replicated and verified from [*Fault Detection for Electric Motors Using Vibration Analysis with 4 kHz PWM Excitation* (WiredWhite)](https://wiredwhite.com/motor-fault-detection-vibration-analysis/).
-
 ---
 
 ## Project Architecture
@@ -113,9 +111,3 @@ MotorFaultDetection_WiredWhite/
 - **Simulink**
 - For `MotorFaultDetection_PWM4kHz.slx`: **Simscape**, **Simscape Electrical**, **Simscape Driveline**, and **Aerospace Blockset**
 - For `MotorFaultDetection_Analytical.slx`: **Simulink** only
-
----
-
-## Reference
-
-- Waqas Javaid, *Motor Fault Detection Using Vibration Analysis*, WiredWhite (2025): https://wiredwhite.com/motor-fault-detection-vibration-analysis/
