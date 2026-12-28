@@ -1,0 +1,4 @@
+scenario,fr_Hz,modulation_index_m,linear_velocity_m_s,mu_dwz_rad_s2,rms_dwz_rad_s2,fft_at_fr_rad_s2,fft_at_120Hz_rad_s2,mean_bearing_damp,status_notes
+healthy,29.30,0.42,5.98,0.7257,0.3729,0.002883,0.0007221,0.03698,Healthy baseline
+imbalance,29.30,0.42,5.98,0.7244,0.5126,0.01798,0.0007834,0.03698,Rotor imbalance peak ~0.26 rad/s^2 near 29.3 Hz (chirp-broadened)
+bearing_wear,29.30,0.42,5.98,0.7255,1.530,0.003299,2.049,0.1664,Bearing wear resonance peak at 120 Hz & 4.5x friction
