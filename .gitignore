@@ -1,0 +1,16 @@
+# MATLAB / Simulink generated cache & temporary files
+slprj/
+*.slxc
+*.asv
+*.autosave
+*.mex*
+*.mat~
+
+# macOS metadata
+.DS_Store
+._*
+Thumbs.db
+
+# MATLAB crash / logs
+matlab_crash_dump.*
+*.log
